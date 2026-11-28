@@ -1127,7 +1127,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-luz-ambar.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18135057352775654"
   },
   {
     "data": "2026-11-28",
