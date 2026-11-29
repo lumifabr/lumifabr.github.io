@@ -1186,7 +1186,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-lux-por-ambiente.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18045133523845559"
   },
   {
     "data": "2026-11-29",
