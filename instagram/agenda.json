@@ -1285,7 +1285,8 @@
     "hora": "08:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-bocal-certo.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18106595213636452"
   },
   {
     "data": "2026-12-01",
