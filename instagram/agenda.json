@@ -1301,7 +1301,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-quadros-30-graus.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18131634785479090"
   },
   {
     "data": "2026-12-01",
