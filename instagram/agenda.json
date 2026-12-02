@@ -1326,7 +1326,8 @@
     "hora": "21:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/cta-1.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "17920958988264477"
   },
   {
     "data": "2026-12-02",
