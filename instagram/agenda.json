@@ -1591,7 +1591,8 @@
     "hora": "08:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-leitura-na-cama.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18083707589397004"
   },
   {
     "data": "2026-12-06",
