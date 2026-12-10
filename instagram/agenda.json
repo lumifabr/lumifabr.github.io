@@ -1833,7 +1833,8 @@
     "hora": "08:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-garagem.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18088712720335964"
   },
   {
     "data": "2026-12-10",
