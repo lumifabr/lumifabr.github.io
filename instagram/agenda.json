@@ -1900,7 +1900,8 @@
     "hora": "10:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/produto-PROD-123.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "17969199009216984"
   },
   {
     "data": "2026-12-11",
