@@ -1908,7 +1908,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-spot-direcionavel.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "17895559911621916"
   },
   {
     "data": "2026-12-11",
