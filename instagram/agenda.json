@@ -1981,7 +1981,8 @@
     "hora": "15:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/produto-PROD-213.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18068013347525143"
   },
   {
     "data": "2026-12-12",
