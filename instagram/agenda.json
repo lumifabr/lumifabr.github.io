@@ -1998,7 +1998,8 @@
     "hora": "21:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/cta-3.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18081361238451020"
   },
   {
     "data": "2026-12-13",
