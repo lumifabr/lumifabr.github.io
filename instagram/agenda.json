@@ -2032,7 +2032,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-corredor.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18030507884872594"
   },
   {
     "data": "2026-12-13",
