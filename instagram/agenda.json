@@ -2200,7 +2200,8 @@
     "hora": "08:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-provador.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18117946898127963"
   },
   {
     "data": "2026-12-16",
