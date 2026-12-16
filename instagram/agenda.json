@@ -2216,7 +2216,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-acabamentos.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18125859124822593"
   },
   {
     "data": "2026-12-16",
