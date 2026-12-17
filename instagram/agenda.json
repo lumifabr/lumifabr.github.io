@@ -2259,7 +2259,8 @@
     "hora": "08:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-lampada-queimando.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "17996199630118608"
   },
   {
     "data": "2026-12-17",
