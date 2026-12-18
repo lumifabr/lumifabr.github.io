@@ -2335,7 +2335,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-pe-direito-alto.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "17885420733632200"
   },
   {
     "data": "2026-12-18",
