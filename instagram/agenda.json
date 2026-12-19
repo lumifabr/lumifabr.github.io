@@ -2394,7 +2394,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-limpeza.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "17983849496921150"
   },
   {
     "data": "2026-12-19",
