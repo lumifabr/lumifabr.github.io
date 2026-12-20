@@ -2459,7 +2459,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-restaurante.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "17952872856075395"
   },
   {
     "data": "2026-12-20",
