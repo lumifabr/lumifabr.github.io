@@ -2575,14 +2575,16 @@
     "hora": "10:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/produto-PROD-007.jpg",
-    "status": "publicado", "media_id": "17906332764454484"
+    "status": "publicado",
+    "media_id": "17906332764454484"
   },
   {
     "data": "2026-12-22",
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-lampadas-coloridas.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18279898810306237"
   },
   {
     "data": "2026-12-22",
