@@ -2650,7 +2650,8 @@
     "hora": "15:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/produto-PROD-1833.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "17975323881298707"
   },
   {
     "data": "2026-12-23",
