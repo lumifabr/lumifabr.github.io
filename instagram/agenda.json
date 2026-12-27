@@ -2885,7 +2885,8 @@
     "hora": "12:30",
     "tipo": "story",
     "imagem": "https://www.lumifa.com.br/instagram/stories/banco/dica-luz-e-sombra.jpg",
-    "status": "programado"
+    "status": "publicado",
+    "media_id": "18087785138370494"
   },
   {
     "data": "2026-12-27",
